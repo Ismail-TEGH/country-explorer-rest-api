@@ -1,0 +1,11 @@
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# System files
+.DS_Store
+
+# Temporary files
+*.tmp

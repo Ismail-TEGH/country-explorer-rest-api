@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css?family=Nunito: 300,regular,500,600,700,800 " rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-content">
+            <h2 class="title">Where in the world?</h2>
+            <p class="toggle-dark"><i class="fa-regular fa-moon  "></i> &nbsp;&nbsp;Dark Mode</p>
+        </div>
+    </header>
+    <main>
+        <div class="search-filter-container">
+            <div class="search-filter">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input  id="search"  type="text" id="search" placeholder="Search for a country">
+            </div>
+            <select name="" id="options">
+                <option hidden>Filter by Region</option>
+                <option value="Africa">Africa</option>
+                <option value="Americas">Americas</option>
+                <option value="Asia">Asia</option>
+                <option value="Europe">Europe</option>
+                <option value="Oceania">Oceania</option>
+            </select>
+        </div>
+        <div class="countries-containers">    
+        </div>
+    </main>
+</body>
+
+</html>
