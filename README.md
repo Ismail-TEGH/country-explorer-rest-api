@@ -47,5 +47,5 @@ This project helped me improve:
 
 ## Author
 
-[Your Name]
+Muhammad Ismail
 Software Engineering Student
